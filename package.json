@@ -1,0 +1,51 @@
+{
+  "name": "@datadock-labs/agent-rules-trojan-gate",
+  "version": "1.0.0",
+  "description": "Offline AI agent rules, Trojan Source Unicode (CVE-2021-42574), MCP Rule-of-Two & reward-hacking CI gate. Zero deps, zero egress.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DataDock Labs",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "agent-rules-trojan-gate": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai-security",
+    "trojan-source",
+    "unicode-bidi",
+    "prompt-injection",
+    "agent-rules",
+    "mcp-security",
+    "owasp-agentic",
+    "reward-hacking",
+    "sarif",
+    "github-action",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datadock-labs/agent-rules-trojan-gate.git"
+  },
+  "homepage": "https://datadock-labs.github.io/",
+  "bugs": {
+    "url": "https://datadock-labs.github.io/support.html"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
